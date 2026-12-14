@@ -1,5 +1,28 @@
-# Tanzeem marketing website
-Open index.html in a browser, or use VS Code Live Server. No build step or dependencies required. The Google font requires internet access; fallback is Arial.
-Brand palette and logo supplied by the owner. Product preview is illustrative, not a screenshot. Pre-launch status is explicit. No contact information, pricing, live lead capture or checkout was invented. Before launch, add a real contact/early-access form, legal pages, finalized pricing, production screenshots and deployment configuration. This standalone static version can be migrated into Next.js when necessary. No existing GitHub repositories were modified.
+# Tanzeem public website
 
-Studio edition: adds scroll reveals, animated hero, scrolling feature ribbon, interactive sample product preview and reduced-motion support. No backend or lead capture is connected.
+The Tanzeem marketing website for business customers: beauty salons, hair salons, barbershops, beauty lounges, spas and related service businesses.
+
+## Run locally
+
+Open `index.html` in a browser or use the VS Code Live Server extension. No build step or dependencies are required.
+
+## Website sections
+
+- Hero and brand introduction
+- Product and feature overview
+- Interactive illustrative product preview
+- Business categories
+- How onboarding works
+- Frequently asked questions
+- Direct business inquiry call to action
+
+## Before public launch
+
+- Add the confirmed Tanzeem WhatsApp number and business email.
+- Connect the inquiry form or contact action to a real lead destination.
+- Replace illustrative interface content with approved screenshots from the production app.
+- Confirm all feature descriptions against the tested release.
+- Finalize pricing and legal pages.
+- Configure domain, hosting, analytics and privacy disclosures.
+
+The product preview is illustrative and uses sample data. It is not a live dashboard or customer account.
