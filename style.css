@@ -1281,3 +1281,6 @@ nav a.active:after {
 .steps article p{font-size:13px;line-height:1.7;color:var(--muted);margin-top:8px}
 @media(max-width:850px){.booking-showcase{padding-top:10px;padding-bottom:65px}.booking-shell{grid-template-columns:1fr;padding:30px;gap:25px}.booking-visual{max-width:620px;width:100%;margin:auto}}
 @media(max-width:480px){.booking-shell{padding:21px;border-radius:18px}.booking-site{padding:13px}.booking-site-nav>span{font-size:7px}.booking-site-hero{padding:19px;min-height:160px}.booking-site-hero h3{font-size:30px}.booking-float{right:-5px}.booking-caption{left:12px}}
+
+/* Balanced feature grid: six capabilities in two clean rows */
+.feature.featured{grid-row:auto}
