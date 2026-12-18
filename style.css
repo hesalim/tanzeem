@@ -1343,3 +1343,94 @@ nav a.active:after {
 .cta-side{position:relative;z-index:1}
 @media(max-width:850px){.hero-grid{min-height:auto;grid-template-columns:1fr;gap:15px}.outcomes{padding-top:70px;padding-bottom:70px}.outcomes-heading{grid-template-columns:1fr;gap:12px}.outcomes-grid{grid-template-columns:1fr 1fr}.outcome-card:last-child{grid-column:span 2}}
 @media(max-width:560px){.outcomes-grid{grid-template-columns:1fr}.outcome-card:last-child{grid-column:auto}.outcome-art{height:190px}.hero-copy h1{font-size:clamp(46px,12vw,62px)}}
+
+
+/* Dedicated mobile experience polish */
+@media (max-width: 850px) {
+  .nav { position:relative; gap:12px; }
+  .menu {
+    display:grid;
+    place-items:center;
+    width:42px;
+    height:42px;
+    flex:none;
+    border:1px solid #dcebe4;
+    border-radius:10px;
+    background:#f4faf6;
+    color:var(--dark);
+    font-size:22px;
+    line-height:1;
+    cursor:pointer;
+  }
+  nav {
+    top:calc(100% + 1px);
+    left:20px;
+    right:20px;
+    width:auto;
+    padding:17px;
+    gap:0;
+    border:1px solid #e0ebe5;
+    border-radius:0 0 14px 14px;
+    box-shadow:0 18px 35px #0e3b3218;
+  }
+  nav a { padding:12px 5px; border-bottom:1px solid #edf2ee; }
+  nav a:last-child { border-bottom:0; }
+  .nav>.btn { display:inline-flex; margin-left:0; padding:10px 12px; gap:8px; font-size:11px; }
+  .hero-grid { width:100%; min-height:0; padding-top:52px; padding-bottom:34px; }
+  .hero-copy { min-width:0; }
+  .hero-copy .eyebrow { font-size:9px; letter-spacing:1.35px; line-height:1.7; }
+  .hero-copy h1 { max-width:100%; font-size:clamp(43px,9.2vw,66px); line-height:1.04; letter-spacing:-.07em; margin:19px 0 16px; overflow-wrap:normal; }
+  .hero-copy>p { max-width:100%; font-size:15px; line-height:1.72; }
+  .hero-copy .actions { margin-top:22px; gap:15px; }
+  .hero-copy .actions .btn { min-height:48px; padding:13px 16px; gap:12px; }
+  .hero-copy .secondary { min-height:44px; display:inline-flex; align-items:center; }
+  .hero-copy .micro { margin-top:15px; line-height:1.6; }
+  .product { width:100%; min-height:465px; transform:none; margin-top:8px; overflow:visible; }
+  .mock { width:min(330px,78vw); max-width:78%; }
+  .float-one { right:0; }
+  .float-two { left:0; }
+  .preview-note { left:50%; transform:translateX(-50%); white-space:nowrap; }
+  .strip-inner { align-items:flex-start; text-align:left; }
+  .strip-inner>span { white-space:normal; line-height:1.5; }
+  .booking-shell { width:100%; }
+  .booking-visual { padding-left:0; padding-right:0; }
+  .booking-float { right:0; }
+}
+@media (max-width: 480px) {
+  .wrap { padding-left:20px; padding-right:20px; }
+  .nav { height:64px; }
+  .brand { font-size:25px; gap:6px; }
+  .brand img { width:30px; height:29px; }
+  .nav>.btn { font-size:10px; padding:9px 10px; }
+  .hero-grid { padding-top:38px; padding-bottom:24px; gap:4px; }
+  .hero-copy h1 { font-size:clamp(42px,11vw,54px); }
+  .hero-copy>p { font-size:14px; }
+  .hero-copy .actions { align-items:flex-start; flex-direction:column; gap:7px; }
+  .hero-copy .actions .btn { width:100%; justify-content:space-between; }
+  .hero-copy .secondary { padding:5px 2px; }
+  .product { min-height:420px; margin-top:0; }
+  .mock { width:min(310px,82vw); max-width:82%; border-width:7px; }
+  .mock-top { padding:15px; }
+  .mock-body { padding:15px 13px; }
+  .mock-body h3 { font-size:19px; }
+  .stats { margin:13px 0; }
+  .stats strong { font-size:24px; }
+  .appt { padding:8px 6px; gap:6px; }
+  .float { max-width:170px; padding:9px; font-size:10px; }
+  .float-one { top:12%; right:-2px; }
+  .float-two { bottom:13%; left:-2px; }
+  .outcomes-heading { gap:8px; }
+  .outcomes-heading h2 { font-size:36px; }
+  .outcome-card { padding:19px; }
+  .booking-shell { padding:19px; }
+  .booking-copy h2 { font-size:35px; }
+  .booking-copy>p { font-size:13px; }
+  .booking-site { padding:12px; }
+  .booking-site-nav>span { font-size:6px; }
+  .booking-site-hero { padding:17px; min-height:150px; }
+  .booking-site-hero h3 { font-size:28px; }
+  .booking-caption { font-size:7px; }
+  .cta { padding:23px; border-radius:18px; }
+  .cta-side { padding:18px; }
+  .footer-top,.footer-bottom { font-size:11px; }
+}
