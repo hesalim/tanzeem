@@ -89,9 +89,9 @@ const previews = {
       ["Available slots", "04"],
     ],
     rows: [
-      ["10:00", "Creative workshop", "Confirmed"],
-      ["12:30", "Private session", "Confirmed"],
-      ["15:00", "Group booking", "Upcoming"],
+      ["10:00", "Hair color & styling", "Confirmed"],
+      ["12:30", "Cut & blow-dry", "Confirmed"],
+      ["15:00", "Signature manicure", "Upcoming"],
     ],
   },
   customers: {
@@ -115,9 +115,9 @@ const previews = {
       ["Expenses", "$65"],
     ],
     rows: [
-      ["Income", "Creative workshop", "$120"],
-      ["Income", "Private session", "$120"],
-      ["Expense", "Supplies", "$65"],
+      ["Income", "Hair color & styling", "$120"],
+      ["Income", "Cut & blow-dry", "$120"],
+      ["Expense", "Salon supplies", "$65"],
     ],
   },
 };
